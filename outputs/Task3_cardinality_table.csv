@@ -1,0 +1,17 @@
+k,strategy,exp_return_%,std_dev_%,sharpe,sectors_held,largest_sector,gap_%,time_s,timed_out
+3,Model 1 (optimized weights),19.7,13.96,1.41,3,Consumer Staples 45%,0.82,42.2,no
+3,Model 2 (equal weights),20.6,14.12,1.46,3,Financials 33%,0.0,0.9,no
+3,Top-k mean,160.8,135.04,1.19,2,Information Technology 67%,,,
+3,Top-k Sharpe,65.0,31.05,2.09,3,Financials 33%,,,
+5,Model 1 (optimized weights),19.7,12.18,1.62,4,Health Care 32%,18.0,60.4,yes
+5,Model 2 (equal weights),19.8,12.51,1.58,5,Consumer Staples 20%,0.77,1.4,no
+5,Top-k mean,148.9,117.31,1.27,2,Information Technology 80%,,,
+5,Top-k Sharpe,59.7,25.29,2.36,4,Industrials 40%,,,
+10,Model 1 (optimized weights),19.7,10.76,1.83,7,Consumer Staples 25%,8.99,60.5,yes
+10,Model 2 (equal weights),20.1,11.16,1.8,8,Consumer Staples 20%,0.79,1.8,no
+10,Top-k mean,126.4,86.65,1.46,4,Information Technology 60%,,,
+10,Top-k Sharpe,57.7,22.34,2.58,9,Industrials 20%,,,
+20,Model 1 (optimized weights),19.7,10.06,1.96,8,Consumer Staples 30%,1.0,9.8,no
+20,Model 2 (equal weights),19.7,10.53,1.87,8,Consumer Staples 35%,0.91,1.3,no
+20,Top-k mean,100.4,62.43,1.61,6,Information Technology 45%,,,
+20,Top-k Sharpe,56.5,24.57,2.3,10,Financials 30%,,,

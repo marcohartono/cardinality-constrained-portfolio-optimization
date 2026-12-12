@@ -1,0 +1,55 @@
+#IEMS 313 Phase II - Task 4: backtest, MODEL 2 (equal weights 1/k)
+#Needs: backtest_model1.run run first for the same CONFIG (it saves R_mv and sd_mv for every date).
+#Writes bt_results_model2_<CONFIG>.csv and bt_weights_model2_<CONFIG>.csv
+#Run in the AMPL IDE:  include backtest_model2.run;
+
+reset;
+model model2.mod;
+suffix relmipgap OUT;
+
+include backtest_config.run; #Sets CONFIG = which oracle settings (written by make_backtest_dats.py)
+set DATES ordered;
+data ("backtest_dats/" & CONFIG & "/dates.dat");
+param R_mv_all{DATES}; #Min-variance return for each date (from backtest_model1.run)
+param sd_mv_all{DATES}; #Min-variance std dev for each date
+data ("backtest_dats/" & CONFIG & "/minvar_all.dat");
+
+option solver gurobi;
+option gurobi_options 'mipgap=0.01 timelim=30 return_mipgap=3';
+option log_file 'backtest_model2_log.txt'; #Rename the log after each CONFIG so it isn't overwritten
+
+#----- CHOICES: keep the SAME as backtest_model1.run -----
+set K_VALUES := {5, 10, 20};
+set C_VALUES := {0, 0.5, 1};
+
+param RESULTS symbolic := "bt_results_model2_" & CONFIG & ".csv";
+param WEIGHTS symbolic := "bt_weights_model2_" & CONFIG & ".csv";
+
+printf "config,model,date,k,c,R_mv,sd_mv,R_target,R_achieved,std_dev,status,timed_out,gap,solve_time,n_held\n" > (RESULTS);
+printf "config,model,date,k,c,ticker,weight\n" > (WEIGHTS);
+
+for {d in DATES} {
+  reset data ASSETS, mu, Sigma;
+  data ("backtest_dats/" & CONFIG & "/" & d & ".dat");
+
+  for {kk in K_VALUES, cc in C_VALUES} {
+    let k := kk;
+    let R := R_mv_all[d] + cc * sd_mv_all[d];
+    solve;
+    if solve_result = "solved" or solve_result = "limit" then {
+      printf "%s,2,%s,%d,%g,%.6f,%.6f,%.6f,%.6f,%.6f,%s,%d,%.6f,%.3f,%d\n",
+        CONFIG, d, k, cc, R_mv_all[d], sd_mv_all[d], R, (1/k) * sum{i in ASSETS} mu[i]*y[i], sqrt(variance),
+        solve_result, if solve_result = "limit" then 1 else 0, variance.relmipgap, _solve_elapsed_time,
+        card{i in ASSETS: y[i] > 0.5} >> (RESULTS);
+      printf {i in ASSETS: y[i] > 0.5} "%s,2,%s,%d,%g,%s,%.8f\n", CONFIG, d, k, cc, i, 1/k >> (WEIGHTS);
+    } else {
+      printf "%s,2,%s,%d,%g,%.6f,%.6f,%.6f,,,%s,0,,%.3f,0\n",
+        CONFIG, d, k, cc, R_mv_all[d], sd_mv_all[d], R, solve_result, _solve_elapsed_time >> (RESULTS);
+    }
+    printf "%s, model 2, k = %d, c = %g: %s, %.1f s\n", d, k, cc, solve_result, _solve_elapsed_time;
+  }
+}
+
+close (RESULTS); close (WEIGHTS);
+printf "\nSaved %s and %s\n", RESULTS, WEIGHTS;
+option log_file '';

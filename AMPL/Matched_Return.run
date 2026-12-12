@@ -1,0 +1,77 @@
+#IEMS 313 Phase II - Task 3 (extra): compare at the SAME return as the Phase I top-k Sharpe heuristic.
+#For each k, the target R is the in-sample expected return of the top-k Sharpe portfolio (k highest mu/std stocks,
+#equal weights). That portfolio is itself feasible for model 2, so both models can always reach the target.
+#Question: at the same return as ranking, how much less risk does optimal selection (model 2) and
+#optimal weighting (model 1) give?
+#Needs insample.dat. Writes matched_results.csv and matched_holdings.csv
+#Run in the AMPL IDE:  include matched_return.run;
+
+#=================== MODEL 1 (optimized weights) ===================
+reset;
+model model1.mod;
+data insample.dat;
+suffix relmipgap OUT;
+
+option solver gurobi;
+option gurobi_options 'mipgap=0.01 timelim=60 return_mipgap=3';
+option log_file 'matched_return_model1_log.txt';
+
+set K_VALUES := {3, 5, 10, 20};
+param sd_stock{i in ASSETS} := sqrt(Sigma[i,i]); #Each stock's std dev (same as Phase I, S - 1)
+param sharpe_rank{i in ASSETS} := 1 + card{j in ASSETS: mu[j]/sd_stock[j] > mu[i]/sd_stock[i]}; #1 = best Sharpe
+
+printf "model,k,R_target,R_achieved,std_dev,status,timed_out,gap,solve_time,n_held\n" > matched_results.csv;
+printf "model,k,ticker,weight\n" > matched_holdings.csv;
+
+for {kk in K_VALUES} {
+  let k := kk;
+  let R := (1/k) * sum{i in ASSETS: sharpe_rank[i] <= k} mu[i]; #Top-k Sharpe portfolio's expected return
+  solve;
+  if solve_result = "solved" or solve_result = "limit" then {
+    printf "1,%d,%.6f,%.6f,%.6f,%s,%d,%.6f,%.3f,%d\n", k, R, sum{i in ASSETS} mu[i]*x[i], sqrt(variance),
+      solve_result, if solve_result = "limit" then 1 else 0, variance.relmipgap, _solve_elapsed_time,
+      card{i in ASSETS: x[i] > 1e-6} >> matched_results.csv;
+    printf {i in ASSETS: x[i] > 1e-6} "1,%d,%s,%.8f\n", k, i, x[i] >> matched_holdings.csv;
+    printf "Model 1, k = %d, R = %.4f: %s, std dev = %.4f, gap = %.4f, %.1f s\n",
+      k, R, solve_result, sqrt(variance), variance.relmipgap, _solve_elapsed_time;
+  } else {
+    printf "1,%d,%.6f,,,%s,0,,%.3f,0\n", k, R, solve_result, _solve_elapsed_time >> matched_results.csv;
+    printf "Model 1, k = %d: %s (no solution to report)\n", k, solve_result;
+  }
+}
+
+#=================== MODEL 2 (equal weights 1/k) ===================
+reset;
+model model2.mod;
+data insample.dat;
+suffix relmipgap OUT;
+
+option solver gurobi;
+option gurobi_options 'mipgap=0.01 timelim=60 return_mipgap=3';
+option log_file 'matched_return_model2_log.txt';
+
+set K_VALUES := {3, 5, 10, 20};
+param sd_stock{i in ASSETS} := sqrt(Sigma[i,i]);
+param sharpe_rank{i in ASSETS} := 1 + card{j in ASSETS: mu[j]/sd_stock[j] > mu[i]/sd_stock[i]};
+
+for {kk in K_VALUES} {
+  let k := kk;
+  let R := (1/k) * sum{i in ASSETS: sharpe_rank[i] <= k} mu[i];
+  solve;
+  if solve_result = "solved" or solve_result = "limit" then {
+    printf "2,%d,%.6f,%.6f,%.6f,%s,%d,%.6f,%.3f,%d\n", k, R, (1/k) * sum{i in ASSETS} mu[i]*y[i], sqrt(variance),
+      solve_result, if solve_result = "limit" then 1 else 0, variance.relmipgap, _solve_elapsed_time,
+      card{i in ASSETS: y[i] > 0.5} >> matched_results.csv;
+    printf {i in ASSETS: y[i] > 0.5} "2,%d,%s,%.8f\n", k, i, 1/k >> matched_holdings.csv;
+    printf "Model 2, k = %d, R = %.4f: %s, std dev = %.4f, gap = %.4f, %.1f s\n",
+      k, R, solve_result, sqrt(variance), variance.relmipgap, _solve_elapsed_time;
+  } else {
+    printf "2,%d,%.6f,,,%s,0,,%.3f,0\n", k, R, solve_result, _solve_elapsed_time >> matched_results.csv;
+    printf "Model 2, k = %d: %s (no solution to report)\n", k, solve_result;
+  }
+}
+
+close matched_results.csv;
+close matched_holdings.csv;
+printf "\nSaved matched_results.csv and matched_holdings.csv\n";
+option log_file '';

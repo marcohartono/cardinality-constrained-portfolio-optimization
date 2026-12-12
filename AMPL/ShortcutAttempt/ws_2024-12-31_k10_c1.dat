@@ -1,0 +1,12 @@
+param ystart :=
+  'KO' 1
+  'GIS' 1
+  'WMT' 1
+  'OXY' 1
+  'CME' 1
+  'BDX' 1
+  'COR' 1
+  'JNJ' 1
+  'EXPD' 1
+  'AAPL' 1
+;

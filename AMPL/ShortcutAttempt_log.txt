@@ -1,0 +1,562 @@
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01088902279
+2.73821e+06 simplex iterations
+351523 branching nodes
+absmipgap=0.000806114, relmipgap=0.07403
+
+suffix absmipgap OUT;
+2014-12-31, k = 5, c = 1, COLD: limit, std dev = 0.1044, gap = 0.0740, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01088902279
+2.55293e+06 simplex iterations
+324380 branching nodes
+absmipgap=0.000840484, relmipgap=0.0771864
+2014-12-31, k = 5, c = 1, WARM: limit, std dev = 0.1044, gap = 0.0772, 30.4 s (start std dev 0.1057)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.00912593723
+2.51064e+06 simplex iterations
+434353 branching nodes
+absmipgap=0.000100289, relmipgap=0.0109894
+2014-12-31, k = 10, c = 1, COLD: limit, std dev = 0.0955, gap = 0.0110, 30.3 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.00912593723
+2.44204e+06 simplex iterations
+401764 branching nodes
+absmipgap=0.000139374, relmipgap=0.0152723
+2014-12-31, k = 10, c = 1, WARM: limit, std dev = 0.0955, gap = 0.0153, 30.4 s (start std dev 0.0984)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01565402672
+2.77437e+06 simplex iterations
+365344 branching nodes
+absmipgap=0.000562261, relmipgap=0.035918
+2016-12-30, k = 5, c = 1, COLD: limit, std dev = 0.1251, gap = 0.0359, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01565402672
+2.63857e+06 simplex iterations
+366774 branching nodes
+absmipgap=0.000570861, relmipgap=0.0364674
+2016-12-30, k = 5, c = 1, WARM: limit, std dev = 0.1251, gap = 0.0365, 30.3 s (start std dev 0.1264)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.007788702996
+2.5447e+06 simplex iterations
+272278 branching nodes
+absmipgap=0.000636954, relmipgap=0.0817792
+2017-12-29, k = 5, c = 0, COLD: limit, std dev = 0.0883, gap = 0.0818, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.007788702996
+2.46535e+06 simplex iterations
+266627 branching nodes
+absmipgap=0.000670847, relmipgap=0.0861307
+2017-12-29, k = 5, c = 0, WARM: limit, std dev = 0.0883, gap = 0.0861, 30.4 s (start std dev 0.0900)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.007973142224
+2.43015e+06 simplex iterations
+240518 branching nodes
+absmipgap=0.000894184, relmipgap=0.11215
+2017-12-29, k = 5, c = 0.5, COLD: limit, std dev = 0.0893, gap = 0.1121, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.007973142224
+2.5976e+06 simplex iterations
+256205 branching nodes
+absmipgap=0.000868351, relmipgap=0.10891
+2017-12-29, k = 5, c = 0.5, WARM: limit, std dev = 0.0893, gap = 0.1089, 30.4 s (start std dev 0.0915)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.008225460091
+2.4854e+06 simplex iterations
+237657 branching nodes
+absmipgap=0.00102055, relmipgap=0.124072
+2017-12-29, k = 5, c = 1, COLD: limit, std dev = 0.0907, gap = 0.1241, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.008225460091
+2.53712e+06 simplex iterations
+233936 branching nodes
+absmipgap=0.00101923, relmipgap=0.123912
+2017-12-29, k = 5, c = 1, WARM: limit, std dev = 0.0907, gap = 0.1239, 30.4 s (start std dev 0.0933)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.006334979362
+2.36706e+06 simplex iterations
+349750 branching nodes
+absmipgap=8.83117e-05, relmipgap=0.0139403
+2017-12-29, k = 10, c = 0.5, COLD: limit, std dev = 0.0796, gap = 0.0139, 30.3 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.006334979362
+2.25894e+06 simplex iterations
+329459 branching nodes
+absmipgap=0.000102759, relmipgap=0.0162209
+2017-12-29, k = 10, c = 0.5, WARM: limit, std dev = 0.0796, gap = 0.0162, 30.4 s (start std dev 0.0819)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.007629358764
+2.32057e+06 simplex iterations
+307967 branching nodes
+absmipgap=0.000465309, relmipgap=0.0609892
+2018-12-31, k = 5, c = 0, COLD: limit, std dev = 0.0873, gap = 0.0610, 30.3 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.007629358764
+2.40411e+06 simplex iterations
+316364 branching nodes
+absmipgap=0.000447513, relmipgap=0.0586567
+2018-12-31, k = 5, c = 0, WARM: limit, std dev = 0.0873, gap = 0.0587, 30.4 s (start std dev 0.0895)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.00783498556
+2.36281e+06 simplex iterations
+291084 branching nodes
+absmipgap=0.000785426, relmipgap=0.100246
+2018-12-31, k = 5, c = 0.5, COLD: limit, std dev = 0.0885, gap = 0.1002, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.007834986872
+2.42646e+06 simplex iterations
+288098 branching nodes
+absmipgap=0.000776383, relmipgap=0.0990918
+2018-12-31, k = 5, c = 0.5, WARM: limit, std dev = 0.0885, gap = 0.0991, 30.4 s (start std dev 0.0913)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.008253838534
+2.28613e+06 simplex iterations
+263371 branching nodes
+absmipgap=0.00128454, relmipgap=0.15563
+2018-12-31, k = 5, c = 1, COLD: limit, std dev = 0.0909, gap = 0.1556, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.008253838534
+2.29124e+06 simplex iterations
+255463 branching nodes
+absmipgap=0.00129521, relmipgap=0.156922
+2018-12-31, k = 5, c = 1, WARM: limit, std dev = 0.0909, gap = 0.1569, 30.4 s (start std dev 0.0925)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.006236174935
+2.31559e+06 simplex iterations
+384850 branching nodes
+absmipgap=0.000193824, relmipgap=0.0310806
+2018-12-31, k = 10, c = 0, COLD: limit, std dev = 0.0790, gap = 0.0311, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.006236174935
+2.24181e+06 simplex iterations
+382251 branching nodes
+absmipgap=0.00019628, relmipgap=0.0314744
+2018-12-31, k = 10, c = 0, WARM: limit, std dev = 0.0790, gap = 0.0315, 30.4 s (start std dev 0.0804)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.006430066759
+2.28370e+06 simplex iterations
+328744 branching nodes
+absmipgap=0.000417982, relmipgap=0.0650043
+2018-12-31, k = 10, c = 0.5, COLD: limit, std dev = 0.0802, gap = 0.0650, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.006430066759
+2.23194e+06 simplex iterations
+327876 branching nodes
+absmipgap=0.000406308, relmipgap=0.0631887
+2018-12-31, k = 10, c = 0.5, WARM: limit, std dev = 0.0802, gap = 0.0632, 30.4 s (start std dev 0.0815)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.006657312402
+2.33512e+06 simplex iterations
+306045 branching nodes
+absmipgap=0.000502267, relmipgap=0.0754459
+2018-12-31, k = 10, c = 1, COLD: limit, std dev = 0.0816, gap = 0.0754, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.006657312402
+2.25723e+06 simplex iterations
+321254 branching nodes
+absmipgap=0.00047796, relmipgap=0.0717947
+2018-12-31, k = 10, c = 1, WARM: limit, std dev = 0.0816, gap = 0.0718, 30.4 s (start std dev 0.0838)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.005893994332
+2.11033e+06 simplex iterations
+398399 branching nodes
+absmipgap=7.5639e-05, relmipgap=0.0128332
+2018-12-31, k = 20, c = 0.5, COLD: limit, std dev = 0.0768, gap = 0.0128, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.005893994332
+2.26359e+06 simplex iterations
+379225 branching nodes
+absmipgap=7.70539e-05, relmipgap=0.0130733
+2018-12-31, k = 20, c = 0.5, WARM: limit, std dev = 0.0768, gap = 0.0131, 30.4 s (start std dev 0.0791)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.006101101777
+2.11934e+06 simplex iterations
+342074 branching nodes
+absmipgap=0.000103827, relmipgap=0.0170178
+2018-12-31, k = 20, c = 1, COLD: limit, std dev = 0.0781, gap = 0.0170, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.006101101777
+2.15096e+06 simplex iterations
+352853 branching nodes
+absmipgap=9.96994e-05, relmipgap=0.0163412
+2018-12-31, k = 20, c = 1, WARM: limit, std dev = 0.0781, gap = 0.0163, 30.4 s (start std dev 0.0799)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01241585577
+2.32527e+06 simplex iterations
+290258 branching nodes
+absmipgap=0.00153643, relmipgap=0.123748
+2019-12-31, k = 5, c = 0, COLD: limit, std dev = 0.1114, gap = 0.1237, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01241585577
+2.24561e+06 simplex iterations
+282076 branching nodes
+absmipgap=0.00152514, relmipgap=0.122838
+2019-12-31, k = 5, c = 0, WARM: limit, std dev = 0.1114, gap = 0.1228, 30.4 s (start std dev 0.1136)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01297773843
+2.22298e+06 simplex iterations
+255492 branching nodes
+absmipgap=0.00213948, relmipgap=0.164858
+2019-12-31, k = 5, c = 0.5, COLD: limit, std dev = 0.1139, gap = 0.1649, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01297773843
+2.29260e+06 simplex iterations
+266057 branching nodes
+absmipgap=0.00211838, relmipgap=0.163232
+2019-12-31, k = 5, c = 0.5, WARM: limit, std dev = 0.1139, gap = 0.1632, 30.4 s (start std dev 0.1158)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01364180937
+2.11351e+06 simplex iterations
+237734 branching nodes
+absmipgap=0.00218498, relmipgap=0.160168
+2019-12-31, k = 5, c = 1, COLD: limit, std dev = 0.1168, gap = 0.1602, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01364180937
+2.19162e+06 simplex iterations
+244306 branching nodes
+absmipgap=0.00216033, relmipgap=0.158361
+2019-12-31, k = 5, c = 1, WARM: limit, std dev = 0.1168, gap = 0.1584, 30.3 s (start std dev 0.1185)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01032966239
+2.64942e+06 simplex iterations
+341603 branching nodes
+absmipgap=0.000342586, relmipgap=0.0331653
+2019-12-31, k = 10, c = 0.5, COLD: limit, std dev = 0.1016, gap = 0.0332, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01032966239
+2.5526e+06 simplex iterations
+345136 branching nodes
+absmipgap=0.00033298, relmipgap=0.0322353
+2019-12-31, k = 10, c = 0.5, WARM: limit, std dev = 0.1016, gap = 0.0322, 30.4 s (start std dev 0.1031)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.0112407774
+2.50919e+06 simplex iterations
+312444 branching nodes
+absmipgap=0.000603209, relmipgap=0.0536626
+2019-12-31, k = 10, c = 1, COLD: limit, std dev = 0.1060, gap = 0.0537, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.0112407774
+2.31988e+06 simplex iterations
+305247 branching nodes
+absmipgap=0.000595598, relmipgap=0.0529855
+2019-12-31, k = 10, c = 1, WARM: limit, std dev = 0.1060, gap = 0.0530, 30.4 s (start std dev 0.1083)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01666027192
+2.72015e+06 simplex iterations
+363250 branching nodes
+absmipgap=0.000474701, relmipgap=0.028493
+2023-12-29, k = 5, c = 0.5, COLD: limit, std dev = 0.1291, gap = 0.0285, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01666027192
+2.61334e+06 simplex iterations
+359688 branching nodes
+absmipgap=0.000470346, relmipgap=0.0282316
+2023-12-29, k = 5, c = 0.5, WARM: limit, std dev = 0.1291, gap = 0.0282, 30.4 s (start std dev 0.1309)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01864267488
+2.58213e+06 simplex iterations
+320607 branching nodes
+absmipgap=0.00137968, relmipgap=0.0740066
+2023-12-29, k = 5, c = 1, COLD: limit, std dev = 0.1365, gap = 0.0740, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01864267488
+2.78453e+06 simplex iterations
+349740 branching nodes
+absmipgap=0.00131623, relmipgap=0.0706028
+2023-12-29, k = 5, c = 1, WARM: limit, std dev = 0.1365, gap = 0.0706, 30.4 s (start std dev 0.1391)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.009680057135
+2.25569e+06 simplex iterations
+233254 branching nodes
+absmipgap=0.00202924, relmipgap=0.209631
+2024-12-31, k = 5, c = 0, COLD: limit, std dev = 0.0984, gap = 0.2096, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.009680057135
+2.37701e+06 simplex iterations
+233938 branching nodes
+absmipgap=0.00208296, relmipgap=0.215181
+2024-12-31, k = 5, c = 0, WARM: limit, std dev = 0.0984, gap = 0.2152, 30.3 s (start std dev 0.1026)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01016939174
+1.99838e+06 simplex iterations
+211182 branching nodes
+absmipgap=0.00248106, relmipgap=0.243973
+2024-12-31, k = 5, c = 0.5, COLD: limit, std dev = 0.1008, gap = 0.2440, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01014866105
+2.0304e+06 simplex iterations
+213278 branching nodes
+absmipgap=0.00246258, relmipgap=0.242651
+2024-12-31, k = 5, c = 0.5, WARM: limit, std dev = 0.1007, gap = 0.2427, 30.4 s (start std dev 0.1053)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01062473657
+1.91357e+06 simplex iterations
+196982 branching nodes
+absmipgap=0.0025805, relmipgap=0.242876
+2024-12-31, k = 5, c = 1, COLD: limit, std dev = 0.1031, gap = 0.2429, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01062473657
+2.04937e+06 simplex iterations
+206594 branching nodes
+absmipgap=0.00261004, relmipgap=0.245657
+2024-12-31, k = 5, c = 1, WARM: limit, std dev = 0.1031, gap = 0.2457, 30.3 s (start std dev 0.1089)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.007929616619
+2.20788e+06 simplex iterations
+270160 branching nodes
+absmipgap=0.000847716, relmipgap=0.106905
+2024-12-31, k = 10, c = 0, COLD: limit, std dev = 0.0890, gap = 0.1069, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.007929616619
+2.2291e+06 simplex iterations
+279060 branching nodes
+absmipgap=0.000803693, relmipgap=0.101353
+2024-12-31, k = 10, c = 0, WARM: limit, std dev = 0.0890, gap = 0.1014, 30.4 s (start std dev 0.0914)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.00812852256
+2.09592e+06 simplex iterations
+241209 branching nodes
+absmipgap=0.000952097, relmipgap=0.11713
+2024-12-31, k = 10, c = 0.5, COLD: limit, std dev = 0.0902, gap = 0.1171, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.00812852256
+2.12623e+06 simplex iterations
+257106 branching nodes
+absmipgap=0.000918207, relmipgap=0.112961
+2024-12-31, k = 10, c = 0.5, WARM: limit, std dev = 0.0902, gap = 0.1130, 30.4 s (start std dev 0.0924)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.008556811958
+2.37943e+06 simplex iterations
+252511 branching nodes
+absmipgap=0.0010924, relmipgap=0.127664
+2024-12-31, k = 10, c = 1, COLD: limit, std dev = 0.0925, gap = 0.1277, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.008543097734
+2.24113e+06 simplex iterations
+241746 branching nodes
+absmipgap=0.00108975, relmipgap=0.127559
+2024-12-31, k = 10, c = 1, WARM: limit, std dev = 0.0924, gap = 0.1276, 30.4 s (start std dev 0.0944)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.0071700418
+1.9036e+06 simplex iterations
+281392 branching nodes
+absmipgap=0.000221419, relmipgap=0.0308811
+2024-12-31, k = 20, c = 0, COLD: limit, std dev = 0.0847, gap = 0.0309, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.0071700418
+1.99422e+06 simplex iterations
+282934 branching nodes
+absmipgap=0.000206008, relmipgap=0.0287318
+2024-12-31, k = 20, c = 0, WARM: limit, std dev = 0.0847, gap = 0.0287, 30.4 s (start std dev 0.0860)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.007273669073
+1.8583e+06 simplex iterations
+282733 branching nodes
+absmipgap=0.000221061, relmipgap=0.030392
+2024-12-31, k = 20, c = 0.5, COLD: limit, std dev = 0.0853, gap = 0.0304, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.007273669073
+1.88682e+06 simplex iterations
+285860 branching nodes
+absmipgap=0.000223622, relmipgap=0.030744
+2024-12-31, k = 20, c = 0.5, WARM: limit, std dev = 0.0853, gap = 0.0307, 30.4 s (start std dev 0.0873)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 0
+Gurobi 13.0.3: time limit, feasible solution; objective 0.007593213581
+2.26618e+06 simplex iterations
+283453 branching nodes
+absmipgap=0.000275936, relmipgap=0.0363399
+2024-12-31, k = 20, c = 1, COLD: limit, std dev = 0.0871, gap = 0.0363, 30.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+  mip:start = 1
+Gurobi 13.0.3: time limit, feasible solution; objective 0.007598588315
+2.19924e+06 simplex iterations
+289089 branching nodes
+absmipgap=0.000290098, relmipgap=0.0381778
+2024-12-31, k = 20, c = 1, WARM: limit, std dev = 0.0872, gap = 0.0382, 30.4 s (start std dev 0.0898)
+
+Saved ShortcutAttempt_results.csv

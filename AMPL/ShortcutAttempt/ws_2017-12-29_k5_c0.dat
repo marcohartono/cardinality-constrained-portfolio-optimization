@@ -1,0 +1,7 @@
+param ystart :=
+  'KO' 1
+  'JNJ' 1
+  'GE' 1
+  'LMT' 1
+  'EVRG' 1
+;

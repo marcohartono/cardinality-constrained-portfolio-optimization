@@ -1,0 +1,35 @@
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 60
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01992489533
+25053 simplex iterations
+4133 branching nodes
+
+suffix absmipgap OUT;
+Model 2, k = 3: solved, std dev = 0.1412, gap = 0.0000, time = 0.87 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 60
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01565446428
+40300 simplex iterations
+6943 branching nodes
+absmipgap=0.000119902, relmipgap=0.00765928
+Model 2, k = 5: solved, std dev = 0.1251, gap = 0.0077, time = 1.39 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 60
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01244432522
+65255 simplex iterations
+13183 branching nodes
+absmipgap=9.86291e-05, relmipgap=0.00792563
+Model 2, k = 10: solved, std dev = 0.1116, gap = 0.0079, time = 1.80 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 60
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01109107038
+36167 simplex iterations
+9293 branching nodes
+absmipgap=0.000101104, relmipgap=0.00911577
+Model 2, k = 20: solved, std dev = 0.1053, gap = 0.0091, time = 1.31 s
+
+Saved cardinality_results.csv and cardinality_holdings.csv

@@ -1,0 +1,7 @@
+param ystart :=
+  'KO' 1
+  'BRO' 1
+  'COO' 1
+  'WM' 1
+  'SO' 1
+;

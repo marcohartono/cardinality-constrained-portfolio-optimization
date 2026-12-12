@@ -1,0 +1,15 @@
+# Python / environments
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+.Rhistory
+
+# Large generated files (rebuilt by Python/make_backtest_dats.py)
+AMPL/backtest_cache/
+AMPL/backtest_dats/
+*.npz
+
+# Course-provided materials
+*.pdf

@@ -1,0 +1,13 @@
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 60
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008848059435
+0 simplex iterations
+15 barrier iterations
+
+Minimum-variance portfolio
+  Status: solved, solve time: 0.43 s
+  Expected return R_mv = 0.0763, std dev sd_mv = 0.0941
+  Stocks with weight > 0.1%: 43
+  Saved R_mv and sd_mv to minvar.dat
+

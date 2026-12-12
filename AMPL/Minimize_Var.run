@@ -1,0 +1,34 @@
+#IEMS 313 Phase II - Step 1: minimum-variance portfolio (the anchor R_mv)
+#Handout: solve model 1 with k = 393 (all stocks allowed) and the return constraint removed.
+#Writes minvar.dat so the other .run files can use R_mv and sd_mv.
+#Run in the AMPL IDE:  include minimize_var.run;
+
+reset;
+model model1.mod;
+data insample.dat;
+
+option solver gurobi;
+option gurobi_options 'mipgap=0.01 timelim=60 return_mipgap=3';
+option log_file 'minimize_var_log.txt'; #Save everything shown in the console to this file
+
+let k := card(ASSETS); #All 393 stocks allowed
+let R := 0; #Not used, because MinReturn is dropped
+drop MinReturn; #No return requirement: just the lowest possible risk
+solve;
+
+param R_mv; #Expected return of the minimum-variance portfolio
+param sd_mv; #Standard deviation of the minimum-variance portfolio
+let R_mv := sum{i in ASSETS} mu[i]*x[i];
+let sd_mv := sqrt(variance);
+
+printf "\nMinimum-variance portfolio\n";
+printf "  Status: %s, solve time: %.2f s\n", solve_result, _solve_elapsed_time;
+printf "  Expected return R_mv = %.4f, std dev sd_mv = %.4f\n", R_mv, sd_mv;
+printf "  Stocks with weight > 0.1%%: %d\n", card{i in ASSETS: x[i] > 0.001};
+
+#Save for the other .run files
+printf "param R_mv := %.10g;\n", R_mv > minvar.dat;
+printf "param sd_mv := %.10g;\n", sd_mv >> minvar.dat;
+close minvar.dat;
+printf "  Saved R_mv and sd_mv to minvar.dat\n\n";
+option log_file ''; #Stop logging

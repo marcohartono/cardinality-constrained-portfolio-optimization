@@ -1,0 +1,1273 @@
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.009529628803
+9299 simplex iterations
+2498 branching nodes
+
+suffix absmipgap OUT;
+2007-12-31, model 2, k = 5, c = 0: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.009689127901
+9100 simplex iterations
+2318 branching nodes
+2007-12-31, model 2, k = 5, c = 0.5: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01016940415
+12292 simplex iterations
+2983 branching nodes
+2007-12-31, model 2, k = 5, c = 1: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.007592251205
+7997 simplex iterations
+2171 branching nodes
+absmipgap=6.71619e-05, relmipgap=0.00884612
+2007-12-31, model 2, k = 10, c = 0: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.007731059852
+5269 simplex iterations
+1404 branching nodes
+absmipgap=3.36805e-05, relmipgap=0.00435652
+2007-12-31, model 2, k = 10, c = 0.5: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008163918425
+5040 simplex iterations
+1251 branching nodes
+absmipgap=7.94311e-05, relmipgap=0.00972953
+2007-12-31, model 2, k = 10, c = 1: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.007064053164
+5491 simplex iterations
+1761 branching nodes
+absmipgap=6.50578e-05, relmipgap=0.0092097
+2007-12-31, model 2, k = 20, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.007178861235
+8892 simplex iterations
+2556 branching nodes
+absmipgap=5.75703e-05, relmipgap=0.00801942
+2007-12-31, model 2, k = 20, c = 0.5: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.007417169007
+3568 simplex iterations
+1034 branching nodes
+absmipgap=6.31361e-05, relmipgap=0.00851216
+2007-12-31, model 2, k = 20, c = 1: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.02704229146
+118 simplex iterations
+1 branching node
+absmipgap=0.000166695, relmipgap=0.00616424
+2008-12-31, model 2, k = 5, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.02884388954
+1131 simplex iterations
+251 branching nodes
+absmipgap=0.000186733, relmipgap=0.00647391
+2008-12-31, model 2, k = 5, c = 0.5: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.03102871664
+1314 simplex iterations
+304 branching nodes
+2008-12-31, model 2, k = 5, c = 1: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.02526952542
+56 simplex iterations
+1 branching node
+absmipgap=0.000249004, relmipgap=0.00985392
+2008-12-31, model 2, k = 10, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.02573393571
+97 simplex iterations
+1 branching node
+absmipgap=0.000193045, relmipgap=0.00750158
+2008-12-31, model 2, k = 10, c = 0.5: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.02768120751
+117 simplex iterations
+1 branching node
+absmipgap=0.00021563, relmipgap=0.00778974
+2008-12-31, model 2, k = 10, c = 1: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.02671101223
+48 simplex iterations
+1 branching node
+absmipgap=0.000233132, relmipgap=0.00872795
+2008-12-31, model 2, k = 20, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.02678210811
+47 simplex iterations
+1 branching node
+absmipgap=0.000266832, relmipgap=0.00996307
+2008-12-31, model 2, k = 20, c = 0.5: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.02842950646
+95 simplex iterations
+1 branching node
+absmipgap=0.00027912, relmipgap=0.00981798
+2008-12-31, model 2, k = 20, c = 1: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.03915604841
+115 simplex iterations
+1 branching node
+absmipgap=0.0003906, relmipgap=0.00997547
+2009-12-31, model 2, k = 5, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.04571787868
+127 simplex iterations
+1 branching node
+2009-12-31, model 2, k = 5, c = 0.5: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.0621015352
+159 simplex iterations
+1 branching node
+absmipgap=0.00048926, relmipgap=0.00787839
+2009-12-31, model 2, k = 5, c = 1: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.03661316018
+51 simplex iterations
+1 branching node
+absmipgap=0.000292906, relmipgap=0.00800002
+2009-12-31, model 2, k = 10, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.04249675241
+132 simplex iterations
+1 branching node
+absmipgap=0.000371637, relmipgap=0.00874507
+2009-12-31, model 2, k = 10, c = 0.5: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.05813294744
+104 simplex iterations
+1 branching node
+absmipgap=0.000562253, relmipgap=0.00967185
+2009-12-31, model 2, k = 10, c = 1: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.03770052225
+43 simplex iterations
+1 branching node
+absmipgap=0.000345266, relmipgap=0.00915812
+2009-12-31, model 2, k = 20, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.04352680886
+115 simplex iterations
+1 branching node
+2009-12-31, model 2, k = 20, c = 0.5: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.06273433965
+131 simplex iterations
+1 branching node
+absmipgap=0.000435024, relmipgap=0.00693439
+2009-12-31, model 2, k = 20, c = 1: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.0194902648
+553 simplex iterations
+115 branching nodes
+absmipgap=5.86155e-05, relmipgap=0.00300743
+2010-12-31, model 2, k = 5, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.02095202184
+314 simplex iterations
+56 branching nodes
+2010-12-31, model 2, k = 5, c = 0.5: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.02350574558
+800 simplex iterations
+185 branching nodes
+absmipgap=6.34278e-05, relmipgap=0.0026984
+2010-12-31, model 2, k = 5, c = 1: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01787360615
+87 simplex iterations
+1 branching node
+absmipgap=0.000121974, relmipgap=0.00682425
+2010-12-31, model 2, k = 10, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01890266782
+748 simplex iterations
+195 branching nodes
+absmipgap=0.000129253, relmipgap=0.00683782
+2010-12-31, model 2, k = 10, c = 0.5: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.02102477834
+714 simplex iterations
+191 branching nodes
+absmipgap=0.000133084, relmipgap=0.00632987
+2010-12-31, model 2, k = 10, c = 1: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01831463252
+129 simplex iterations
+3 branching nodes
+absmipgap=9.93275e-05, relmipgap=0.00542339
+2010-12-31, model 2, k = 20, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01837123472
+98 simplex iterations
+1 branching node
+absmipgap=1.49968e-06, relmipgap=8.16322e-05
+2010-12-31, model 2, k = 20, c = 0.5: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.02027510645
+162 simplex iterations
+5 branching nodes
+absmipgap=7.62075e-05, relmipgap=0.00375867
+2010-12-31, model 2, k = 20, c = 1: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01670186199
+32 simplex iterations
+1 branching node
+absmipgap=0.000163053, relmipgap=0.00976257
+2011-12-30, model 2, k = 5, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01846830265
+336 simplex iterations
+73 branching nodes
+2011-12-30, model 2, k = 5, c = 0.5: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.0201893302
+120 simplex iterations
+1 branching node
+absmipgap=0.000146005, relmipgap=0.00723177
+2011-12-30, model 2, k = 5, c = 1: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01641886595
+44 simplex iterations
+1 branching node
+absmipgap=0.000139103, relmipgap=0.00847211
+2011-12-30, model 2, k = 10, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01749702598
+104 simplex iterations
+1 branching node
+absmipgap=4.64828e-05, relmipgap=0.00265661
+2011-12-30, model 2, k = 10, c = 0.5: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01962840561
+83 simplex iterations
+1 branching node
+absmipgap=5.76664e-07, relmipgap=2.93791e-05
+2011-12-30, model 2, k = 10, c = 1: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01747108027
+45 simplex iterations
+1 branching node
+absmipgap=0.000166463, relmipgap=0.0095279
+2011-12-30, model 2, k = 20, c = 0: solved, 0.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.0181467008
+108 simplex iterations
+1 branching node
+absmipgap=1.17229e-05, relmipgap=0.000646008
+2011-12-30, model 2, k = 20, c = 0.5: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01996848491
+99 simplex iterations
+1 branching node
+absmipgap=4.68194e-05, relmipgap=0.00234466
+2011-12-30, model 2, k = 20, c = 1: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01374259021
+432 simplex iterations
+123 branching nodes
+2012-12-31, model 2, k = 5, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01421741138
+1154 simplex iterations
+249 branching nodes
+absmipgap=6.23161e-05, relmipgap=0.00438308
+2012-12-31, model 2, k = 5, c = 0.5: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01565032056
+414 simplex iterations
+77 branching nodes
+absmipgap=1.77057e-05, relmipgap=0.00113133
+2012-12-31, model 2, k = 5, c = 1: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01248260179
+89 simplex iterations
+1 branching node
+absmipgap=6.90098e-05, relmipgap=0.00552848
+2012-12-31, model 2, k = 10, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01306381048
+109 simplex iterations
+1 branching node
+absmipgap=3.41833e-05, relmipgap=0.00261664
+2012-12-31, model 2, k = 10, c = 0.5: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01481741985
+1125 simplex iterations
+277 branching nodes
+absmipgap=0.000132993, relmipgap=0.00897546
+2012-12-31, model 2, k = 10, c = 1: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01302783529
+62 simplex iterations
+1 branching node
+absmipgap=0.00011694, relmipgap=0.00897614
+2012-12-31, model 2, k = 20, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01341771102
+87 simplex iterations
+1 branching node
+absmipgap=0.000131311, relmipgap=0.00978643
+2012-12-31, model 2, k = 20, c = 0.5: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01503765704
+94 simplex iterations
+1 branching node
+absmipgap=0.000127418, relmipgap=0.00847326
+2012-12-31, model 2, k = 20, c = 1: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.009335460159
+4786 simplex iterations
+1353 branching nodes
+2013-12-31, model 2, k = 5, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.009585001772
+9590 simplex iterations
+2670 branching nodes
+2013-12-31, model 2, k = 5, c = 0.5: solved, 1.0 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01025664162
+35477 simplex iterations
+9305 branching nodes
+absmipgap=3.51182e-05, relmipgap=0.00342394
+2013-12-31, model 2, k = 5, c = 1: solved, 0.9 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.007819582338
+4854 simplex iterations
+1313 branching nodes
+2013-12-31, model 2, k = 10, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008243792587
+14919 simplex iterations
+4259 branching nodes
+absmipgap=7.4812e-05, relmipgap=0.00907495
+2013-12-31, model 2, k = 10, c = 0.5: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008683090902
+20370 simplex iterations
+5920 branching nodes
+absmipgap=7.14305e-05, relmipgap=0.00822639
+2013-12-31, model 2, k = 10, c = 1: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.007623470892
+699 simplex iterations
+185 branching nodes
+absmipgap=6.99468e-05, relmipgap=0.00917519
+2013-12-31, model 2, k = 20, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.007628103408
+1475 simplex iterations
+377 branching nodes
+absmipgap=5.05668e-05, relmipgap=0.00662901
+2013-12-31, model 2, k = 20, c = 0.5: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.007836794024
+2259 simplex iterations
+595 branching nodes
+absmipgap=7.24083e-05, relmipgap=0.00923953
+2013-12-31, model 2, k = 20, c = 1: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.009919866654
+4659 simplex iterations
+1207 branching nodes
+2014-12-31, model 2, k = 5, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01017800349
+10633 simplex iterations
+2558 branching nodes
+2014-12-31, model 2, k = 5, c = 0.5: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01108572006
+39975 simplex iterations
+9015 branching nodes
+absmipgap=6.11556e-05, relmipgap=0.00551661
+2014-12-31, model 2, k = 5, c = 1: solved, 1.3 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008557572444
+5188 simplex iterations
+1329 branching nodes
+2014-12-31, model 2, k = 10, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008861035446
+9891 simplex iterations
+2737 branching nodes
+absmipgap=7.01554e-05, relmipgap=0.00791729
+2014-12-31, model 2, k = 10, c = 0.5: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.009587545738
+46725 simplex iterations
+11661 branching nodes
+absmipgap=9.27693e-05, relmipgap=0.00967602
+2014-12-31, model 2, k = 10, c = 1: solved, 1.2 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008315292545
+2444 simplex iterations
+709 branching nodes
+absmipgap=7.98856e-05, relmipgap=0.00960707
+2014-12-31, model 2, k = 20, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008431270708
+4935 simplex iterations
+1434 branching nodes
+absmipgap=5.84621e-05, relmipgap=0.00693396
+2014-12-31, model 2, k = 20, c = 0.5: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008943161069
+10485 simplex iterations
+2872 branching nodes
+absmipgap=8.64651e-05, relmipgap=0.0096683
+2014-12-31, model 2, k = 20, c = 1: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01203633528
+4724 simplex iterations
+1327 branching nodes
+2015-12-31, model 2, k = 5, c = 0: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01240381845
+10903 simplex iterations
+2806 branching nodes
+2015-12-31, model 2, k = 5, c = 0.5: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01332989982
+9097 simplex iterations
+2189 branching nodes
+2015-12-31, model 2, k = 5, c = 1: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01106095969
+5860 simplex iterations
+1776 branching nodes
+absmipgap=9.27053e-05, relmipgap=0.00838131
+2015-12-31, model 2, k = 10, c = 0: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01138057037
+16410 simplex iterations
+4595 branching nodes
+absmipgap=0.000110137, relmipgap=0.00967763
+2015-12-31, model 2, k = 10, c = 0.5: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01185241575
+1401 simplex iterations
+317 branching nodes
+absmipgap=9.42945e-05, relmipgap=0.00795572
+2015-12-31, model 2, k = 10, c = 1: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01074769945
+1115 simplex iterations
+267 branching nodes
+absmipgap=0.000106663, relmipgap=0.00992427
+2015-12-31, model 2, k = 20, c = 0: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01091653059
+267 simplex iterations
+21 branching nodes
+absmipgap=0.000104526, relmipgap=0.009575
+2015-12-31, model 2, k = 20, c = 0.5: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01151564752
+280 simplex iterations
+10 branching nodes
+absmipgap=0.000108702, relmipgap=0.00943949
+2015-12-31, model 2, k = 20, c = 1: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01399307476
+6648 simplex iterations
+1771 branching nodes
+2016-12-30, model 2, k = 5, c = 0: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01470570605
+11691 simplex iterations
+2738 branching nodes
+absmipgap=9.03231e-05, relmipgap=0.00614204
+2016-12-30, model 2, k = 5, c = 0.5: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01598886995
+23796 simplex iterations
+5509 branching nodes
+absmipgap=6.00522e-05, relmipgap=0.00375587
+2016-12-30, model 2, k = 5, c = 1: solved, 0.9 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01237388945
+1837 simplex iterations
+478 branching nodes
+absmipgap=9.92389e-05, relmipgap=0.00802003
+2016-12-30, model 2, k = 10, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01294482677
+6357 simplex iterations
+1509 branching nodes
+absmipgap=9.51952e-05, relmipgap=0.00735392
+2016-12-30, model 2, k = 10, c = 0.5: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01399231438
+5323 simplex iterations
+1458 branching nodes
+absmipgap=0.000104734, relmipgap=0.00748512
+2016-12-30, model 2, k = 10, c = 1: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01229363003
+174 simplex iterations
+7 branching nodes
+absmipgap=0.000110788, relmipgap=0.00901181
+2016-12-30, model 2, k = 20, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.0124795138
+403 simplex iterations
+71 branching nodes
+absmipgap=0.000118345, relmipgap=0.00948313
+2016-12-30, model 2, k = 20, c = 0.5: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01366975533
+2982 simplex iterations
+756 branching nodes
+absmipgap=0.000133113, relmipgap=0.0097378
+2016-12-30, model 2, k = 20, c = 1: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.00852160211
+30635 simplex iterations
+6522 branching nodes
+absmipgap=6.7447e-05, relmipgap=0.00791483
+2017-12-29, model 2, k = 5, c = 0: solved, 1.1 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.0086883207
+43521 simplex iterations
+8342 branching nodes
+absmipgap=5.96326e-05, relmipgap=0.00686354
+2017-12-29, model 2, k = 5, c = 0.5: solved, 1.3 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.009105481757
+63292 simplex iterations
+11882 branching nodes
+absmipgap=7.52187e-05, relmipgap=0.00826081
+2017-12-29, model 2, k = 5, c = 1: solved, 1.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.006948575516
+32217 simplex iterations
+7377 branching nodes
+absmipgap=5.83433e-05, relmipgap=0.00839644
+2017-12-29, model 2, k = 10, c = 0: solved, 1.0 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.007068600161
+44791 simplex iterations
+9687 branching nodes
+absmipgap=6.17902e-05, relmipgap=0.00874151
+2017-12-29, model 2, k = 10, c = 0.5: solved, 1.2 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.007248124748
+32996 simplex iterations
+7314 branching nodes
+absmipgap=6.13033e-05, relmipgap=0.00845781
+2017-12-29, model 2, k = 10, c = 1: solved, 1.1 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.006427799938
+7993 simplex iterations
+2080 branching nodes
+absmipgap=5.93159e-05, relmipgap=0.00922803
+2017-12-29, model 2, k = 20, c = 0: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.006504117067
+10372 simplex iterations
+2454 branching nodes
+absmipgap=6.47283e-05, relmipgap=0.00995189
+2017-12-29, model 2, k = 20, c = 0.5: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.006717984571
+8218 simplex iterations
+1968 branching nodes
+absmipgap=5.82813e-05, relmipgap=0.00867541
+2017-12-29, model 2, k = 20, c = 1: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008181883773
+25134 simplex iterations
+5486 branching nodes
+2018-12-31, model 2, k = 5, c = 0: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008465283138
+38529 simplex iterations
+8109 branching nodes
+2018-12-31, model 2, k = 5, c = 0.5: solved, 1.2 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008703707806
+35205 simplex iterations
+7679 branching nodes
+absmipgap=1.29531e-05, relmipgap=0.00148823
+2018-12-31, model 2, k = 5, c = 1: solved, 0.9 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.006754938258
+22055 simplex iterations
+5962 branching nodes
+absmipgap=4.27412e-05, relmipgap=0.0063274
+2018-12-31, model 2, k = 10, c = 0: solved, 0.9 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.006889846641
+38176 simplex iterations
+9322 branching nodes
+absmipgap=6.05972e-05, relmipgap=0.00879515
+2018-12-31, model 2, k = 10, c = 0.5: solved, 1.2 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.007258061459
+121613 simplex iterations
+28752 branching nodes
+absmipgap=6.22914e-05, relmipgap=0.00858237
+2018-12-31, model 2, k = 10, c = 1: solved, 2.0 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.006410962921
+9061 simplex iterations
+2420 branching nodes
+absmipgap=6.40797e-05, relmipgap=0.00999533
+2018-12-31, model 2, k = 20, c = 0: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.006424732228
+12976 simplex iterations
+3355 branching nodes
+absmipgap=6.14832e-05, relmipgap=0.00956977
+2018-12-31, model 2, k = 20, c = 0.5: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.006628293561
+72492 simplex iterations
+19697 branching nodes
+absmipgap=6.60184e-05, relmipgap=0.00996008
+2018-12-31, model 2, k = 20, c = 1: solved, 1.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01287255024
+49135 simplex iterations
+10562 branching nodes
+absmipgap=8.17806e-05, relmipgap=0.0063531
+2019-12-31, model 2, k = 5, c = 0: solved, 1.3 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01328964592
+68004 simplex iterations
+13870 branching nodes
+absmipgap=7.03336e-05, relmipgap=0.00529236
+2019-12-31, model 2, k = 5, c = 0.5: solved, 1.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01415918341
+63008 simplex iterations
+12206 branching nodes
+absmipgap=6.54907e-05, relmipgap=0.00462532
+2019-12-31, model 2, k = 5, c = 1: solved, 1.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01016252542
+15678 simplex iterations
+3784 branching nodes
+absmipgap=7.09254e-05, relmipgap=0.00697911
+2019-12-31, model 2, k = 10, c = 0: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01073120961
+49828 simplex iterations
+10976 branching nodes
+absmipgap=9.48683e-05, relmipgap=0.00884041
+2019-12-31, model 2, k = 10, c = 0.5: solved, 1.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01170901497
+98399 simplex iterations
+22112 branching nodes
+absmipgap=0.000111651, relmipgap=0.00953545
+2019-12-31, model 2, k = 10, c = 1: solved, 2.1 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.009865318837
+1107 simplex iterations
+206 branching nodes
+absmipgap=9.58926e-05, relmipgap=0.00972017
+2019-12-31, model 2, k = 20, c = 0: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01015438072
+12560 simplex iterations
+3169 branching nodes
+absmipgap=9.81564e-05, relmipgap=0.00966641
+2019-12-31, model 2, k = 20, c = 0.5: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01086263204
+9152 simplex iterations
+2337 branching nodes
+absmipgap=0.000105224, relmipgap=0.00968678
+2019-12-31, model 2, k = 20, c = 1: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.04294837544
+1351 simplex iterations
+299 branching nodes
+2020-12-31, model 2, k = 5, c = 0: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.05188951615
+24933 simplex iterations
+6137 branching nodes
+absmipgap=0.000370895, relmipgap=0.00714778
+2020-12-31, model 2, k = 5, c = 0.5: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.06408840552
+28039 simplex iterations
+6890 branching nodes
+absmipgap=0.000542681, relmipgap=0.00846769
+2020-12-31, model 2, k = 5, c = 1: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.03874319666
+1999 simplex iterations
+459 branching nodes
+absmipgap=0.000330739, relmipgap=0.0085367
+2020-12-31, model 2, k = 10, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.04266707174
+1829 simplex iterations
+454 branching nodes
+absmipgap=0.00036488, relmipgap=0.0085518
+2020-12-31, model 2, k = 10, c = 0.5: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.05195108283
+1760 simplex iterations
+433 branching nodes
+absmipgap=0.000354398, relmipgap=0.00682175
+2020-12-31, model 2, k = 10, c = 1: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.03900470399
+81 simplex iterations
+1 branching node
+absmipgap=0.00037776, relmipgap=0.00968498
+2020-12-31, model 2, k = 20, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.04155437424
+116 simplex iterations
+1 branching node
+absmipgap=0.000413769, relmipgap=0.00995729
+2020-12-31, model 2, k = 20, c = 0.5: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.05047128808
+185 simplex iterations
+1 branching node
+absmipgap=0.000441321, relmipgap=0.00874399
+2020-12-31, model 2, k = 20, c = 1: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.03952832159
+1575 simplex iterations
+385 branching nodes
+2021-12-31, model 2, k = 5, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.04491718793
+10065 simplex iterations
+2459 branching nodes
+2021-12-31, model 2, k = 5, c = 0.5: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.05183670421
+12239 simplex iterations
+3020 branching nodes
+absmipgap=0.000293636, relmipgap=0.00566463
+2021-12-31, model 2, k = 5, c = 1: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.03500227544
+95 simplex iterations
+1 branching node
+absmipgap=0.000247462, relmipgap=0.00706987
+2021-12-31, model 2, k = 10, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.03719769365
+1002 simplex iterations
+218 branching nodes
+absmipgap=0.000150291, relmipgap=0.00404032
+2021-12-31, model 2, k = 10, c = 0.5: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.04285987079
+4543 simplex iterations
+1138 branching nodes
+absmipgap=0.000201707, relmipgap=0.0047062
+2021-12-31, model 2, k = 10, c = 1: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.03512983557
+79 simplex iterations
+1 branching node
+absmipgap=0.000331222, relmipgap=0.0094285
+2021-12-31, model 2, k = 20, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.03681960771
+97 simplex iterations
+1 branching node
+absmipgap=0.000365151, relmipgap=0.0099173
+2021-12-31, model 2, k = 20, c = 0.5: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.04180919564
+130 simplex iterations
+1 branching node
+absmipgap=0.000416613, relmipgap=0.00996462
+2021-12-31, model 2, k = 20, c = 1: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.0167313366
+3644 simplex iterations
+926 branching nodes
+absmipgap=4.25246e-05, relmipgap=0.00254161
+2022-12-30, model 2, k = 5, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01741023116
+4749 simplex iterations
+1043 branching nodes
+2022-12-30, model 2, k = 5, c = 0.5: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01984030261
+26102 simplex iterations
+6173 branching nodes
+absmipgap=2.77931e-05, relmipgap=0.00140084
+2022-12-30, model 2, k = 5, c = 1: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01487457746
+4410 simplex iterations
+1218 branching nodes
+absmipgap=6.10343e-05, relmipgap=0.00410326
+2022-12-30, model 2, k = 10, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01552084883
+9523 simplex iterations
+2294 branching nodes
+absmipgap=7.88453e-05, relmipgap=0.00507996
+2022-12-30, model 2, k = 10, c = 0.5: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01707816434
+8137 simplex iterations
+2000 branching nodes
+absmipgap=0.00013675, relmipgap=0.0080073
+2022-12-30, model 2, k = 10, c = 1: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.0145166712
+272 simplex iterations
+28 branching nodes
+absmipgap=0.000121625, relmipgap=0.0083783
+2022-12-30, model 2, k = 20, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01500876133
+3293 simplex iterations
+864 branching nodes
+absmipgap=0.000143885, relmipgap=0.00958675
+2022-12-30, model 2, k = 20, c = 0.5: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01622137644
+2044 simplex iterations
+394 branching nodes
+absmipgap=0.000128694, relmipgap=0.0079336
+2022-12-30, model 2, k = 20, c = 1: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01557610136
+2878 simplex iterations
+622 branching nodes
+2023-12-29, model 2, k = 5, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01709206778
+23208 simplex iterations
+5198 branching nodes
+absmipgap=0.000140083, relmipgap=0.00819582
+2023-12-29, model 2, k = 5, c = 0.5: solved, 0.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01895014663
+37492 simplex iterations
+8291 branching nodes
+absmipgap=1.08438e-05, relmipgap=0.000572229
+2023-12-29, model 2, k = 5, c = 1: solved, 0.9 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01391535911
+2436 simplex iterations
+604 branching nodes
+2023-12-29, model 2, k = 10, c = 0: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01468306342
+11159 simplex iterations
+2705 branching nodes
+absmipgap=7.78603e-05, relmipgap=0.00530273
+2023-12-29, model 2, k = 10, c = 0.5: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.0160321766
+6643 simplex iterations
+1785 branching nodes
+absmipgap=6.78557e-05, relmipgap=0.00423247
+2023-12-29, model 2, k = 10, c = 1: solved, 0.7 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01389901394
+160 simplex iterations
+14 branching nodes
+absmipgap=0.000105367, relmipgap=0.0075809
+2023-12-29, model 2, k = 20, c = 0: solved, 0.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01427343028
+624 simplex iterations
+137 branching nodes
+absmipgap=0.000140653, relmipgap=0.00985418
+2023-12-29, model 2, k = 20, c = 0.5: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01545614014
+1366 simplex iterations
+303 branching nodes
+absmipgap=0.000143054, relmipgap=0.00925549
+2023-12-29, model 2, k = 20, c = 1: solved, 0.6 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01101564175
+112440 simplex iterations
+21417 branching nodes
+absmipgap=4.93637e-05, relmipgap=0.00448123
+2024-12-31, model 2, k = 5, c = 0: solved, 2.1 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01142804097
+161748 simplex iterations
+29265 branching nodes
+absmipgap=0.000114066, relmipgap=0.00998125
+2024-12-31, model 2, k = 5, c = 0.5: solved, 2.5 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01187113946
+130571 simplex iterations
+22518 branching nodes
+absmipgap=7.04798e-05, relmipgap=0.00593707
+2024-12-31, model 2, k = 5, c = 1: solved, 2.3 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008517904437
+77005 simplex iterations
+17207 branching nodes
+absmipgap=6.83213e-05, relmipgap=0.0080209
+2024-12-31, model 2, k = 10, c = 0: solved, 1.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008621127452
+77568 simplex iterations
+16667 branching nodes
+absmipgap=8.18702e-05, relmipgap=0.00949646
+2024-12-31, model 2, k = 10, c = 0.5: solved, 1.8 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.009018362214
+135498 simplex iterations
+29515 branching nodes
+absmipgap=8.44039e-05, relmipgap=0.00935911
+2024-12-31, model 2, k = 10, c = 1: solved, 2.4 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.007765289283
+192745 simplex iterations
+51769 branching nodes
+absmipgap=7.61612e-05, relmipgap=0.0098079
+2024-12-31, model 2, k = 20, c = 0: solved, 3.2 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.007873411599
+290349 simplex iterations
+73988 branching nodes
+absmipgap=7.79275e-05, relmipgap=0.00989755
+2024-12-31, model 2, k = 20, c = 0.5: solved, 4.3 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 30
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.008113078576
+110657 simplex iterations
+27867 branching nodes
+absmipgap=7.89817e-05, relmipgap=0.00973511
+2024-12-31, model 2, k = 20, c = 1: solved, 2.3 s
+
+Saved bt_results_model2_n2000.csv and bt_weights_model2_n2000.csv

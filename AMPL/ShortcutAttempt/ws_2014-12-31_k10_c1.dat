@@ -1,0 +1,12 @@
+param ystart :=
+  'MCD' 1
+  'PEP' 1
+  'WMT' 1
+  'ERIE' 1
+  'WTW' 1
+  'BDX' 1
+  'DGX' 1
+  'DE' 1
+  'DUK' 1
+  'SO' 1
+;

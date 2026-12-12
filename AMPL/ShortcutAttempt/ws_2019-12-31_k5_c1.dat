@@ -1,0 +1,7 @@
+param ystart :=
+  'MCD' 1
+  'HBAN' 1
+  'NEM' 1
+  'EVRG' 1
+  'SO' 1
+;

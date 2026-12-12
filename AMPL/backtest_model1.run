@@ -1,0 +1,71 @@
+#IEMS 313 Phase II - Task 4: backtest, MODEL 1 (also finds R_mv and sd_mv for every date)
+#Needs: make_backtest_dats.py run first (it writes backtest_config.run and backtest_dats/<CONFIG>/).
+#For each rebalancing date: solve the min-variance portfolio -> R_mv, sd_mv,
+#then solve model 1 for every k and c with target R = R_mv + c * sd_mv.
+#Writes bt_results_model1_<CONFIG>.csv, bt_weights_model1_<CONFIG>.csv and backtest_dats/<CONFIG>/minvar_all.dat
+#Run in the AMPL IDE:  include backtest_model1.run;
+
+reset;
+model model1.mod;
+suffix relmipgap OUT;
+
+include backtest_config.run; #Sets CONFIG = which oracle settings (written by make_backtest_dats.py)
+set DATES ordered; #Rebalancing dates
+data ("backtest_dats/" & CONFIG & "/dates.dat");
+
+option solver gurobi;
+option gurobi_options 'mipgap=0.01 timelim=30 return_mipgap=3';
+#timelim=30: the backtest has many solves, so we allow 30 s each (report the gap and timeouts)
+option log_file 'backtest_model1_log.txt'; #Rename the log after each CONFIG so it isn't overwritten
+
+#----- CHOICES (justify in the report) -----
+set K_VALUES := {5, 10, 20}; #Number of stocks
+set C_VALUES := {0, 0.5, 1}; #Target R = R_mv + c * sd_mv (0 = lowest risk, 1 = aggressive)
+
+param R_mv; param sd_mv;
+param RESULTS symbolic := "bt_results_model1_" & CONFIG & ".csv";
+param WEIGHTS symbolic := "bt_weights_model1_" & CONFIG & ".csv";
+param MVFILE symbolic := "backtest_dats/" & CONFIG & "/minvar_all.dat";
+
+printf "config,model,date,k,c,R_mv,sd_mv,R_target,R_achieved,std_dev,status,timed_out,gap,solve_time,n_held\n" > (RESULTS);
+printf "config,model,date,k,c,ticker,weight\n" > (WEIGHTS);
+printf "param: R_mv_all sd_mv_all :=\n" > (MVFILE);
+
+for {d in DATES} {
+  reset data ASSETS, mu, Sigma;
+  data ("backtest_dats/" & CONFIG & "/" & d & ".dat");
+
+  #Step 1: minimum-variance portfolio for this date (all stocks allowed, no return target)
+  let k := card(ASSETS);
+  let R := 0;
+  drop MinReturn;
+  solve;
+  let R_mv := sum{i in ASSETS} mu[i]*x[i];
+  let sd_mv := sqrt(variance);
+  printf "'%s' %.10g %.10g\n", d, R_mv, sd_mv >> (MVFILE);
+  printf "%s, 393, min-variance: R_mv = %.4f, sd_mv = %.4f (%s, %.1f s)\n", d, R_mv, sd_mv, solve_result, _solve_elapsed_time;
+  restore MinReturn;
+
+  #Step 2: model 1 for every k and c
+  for {kk in K_VALUES, cc in C_VALUES} {
+    let k := kk;
+    let R := R_mv + cc * sd_mv;
+    solve;
+    if solve_result = "solved" or solve_result = "limit" then {
+      printf "%s,1,%s,%d,%g,%.6f,%.6f,%.6f,%.6f,%.6f,%s,%d,%.6f,%.3f,%d\n",
+        CONFIG, d, k, cc, R_mv, sd_mv, R, sum{i in ASSETS} mu[i]*x[i], sqrt(variance), solve_result,
+        if solve_result = "limit" then 1 else 0, variance.relmipgap, _solve_elapsed_time,
+        card{i in ASSETS: x[i] > 1e-6} >> (RESULTS);
+      printf {i in ASSETS: x[i] > 1e-6} "%s,1,%s,%d,%g,%s,%.8f\n", CONFIG, d, k, cc, i, x[i] >> (WEIGHTS);
+    } else {
+      printf "%s,1,%s,%d,%g,%.6f,%.6f,%.6f,,,%s,0,,%.3f,0\n",
+        CONFIG, d, k, cc, R_mv, sd_mv, R, solve_result, _solve_elapsed_time >> (RESULTS);
+    }
+    printf "%s, model 1, k = %d, c = %g: %s, %.1f s\n", d, k, cc, solve_result, _solve_elapsed_time;
+  }
+}
+
+printf ";\n" >> (MVFILE);
+close (RESULTS); close (WEIGHTS); close (MVFILE);
+printf "\nSaved %s, %s and %s\n", RESULTS, WEIGHTS, MVFILE;
+option log_file '';

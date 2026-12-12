@@ -1,0 +1,12 @@
+param ystart :=
+  'MO' 1
+  'KO' 1
+  'SLB' 1
+  'AIG' 1
+  'DGX' 1
+  'GE' 1
+  'NEM' 1
+  'PSA' 1
+  'EVRG' 1
+  'SO' 1
+;

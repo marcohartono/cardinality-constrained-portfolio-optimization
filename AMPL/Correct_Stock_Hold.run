@@ -1,0 +1,92 @@
+#IEMS 313 Phase II - Task 3: one target return R, both models, each k
+#Needs minvar.dat (run minimize_var.run first).
+#Writes:
+#  cardinality_results.csv   one row per (model, k): return, std dev, status, gap, time
+#  cardinality_holdings.csv  one row per stock held: used for the sector allocation table
+#Run in the AMPL IDE:  include correct_stock_hold.run;
+
+#=================== MODEL 1 (optimized weights) ===================
+reset;
+model model1.mod;
+data insample.dat;
+param R_mv; param sd_mv;
+data minvar.dat;
+suffix relmipgap OUT; #Lets Gurobi send back the optimality gap (must be declared before the loop)
+
+option solver gurobi;
+option gurobi_options 'mipgap=0.01 timelim=60 return_mipgap=3';
+option log_file 'correct_stock_hold_model1_log.txt'; #Save everything shown in the console to this file
+#mipgap=0.01: stop within 1% of optimal; timelim=60: stop after 60 s (then status = limit)
+
+set K_VALUES := {3, 5, 10, 20}; #Values of k to test
+param MODEL_NUM := 1;
+
+#----- CHOICE OF R (justify in the report) -----
+#Target = expected return of the Phase I equal-weight portfolio (average of all mu)
+param R_TARGET := (1/card(ASSETS)) * sum{i in ASSETS} mu[i];
+#To use a different target, replace the line above, e.g.  param R_TARGET := R_mv + 0.05;
+
+printf "model,k,R_target,R_achieved,std_dev,status,timed_out,gap,solve_time,n_held\n" > cardinality_results.csv;
+printf "model,k,ticker,weight\n" > cardinality_holdings.csv;
+
+let R := R_TARGET;
+printf "\nTarget return R = %.4f (R_mv = %.4f)\n", R, R_mv;
+
+for {kk in K_VALUES} {
+  let k := kk;
+  solve;
+  if solve_result = "solved" or solve_result = "limit" then {
+    printf "1,%d,%.6f,%.6f,%.6f,%s,%d,%.6f,%.3f,%d\n",
+      k, R, sum{i in ASSETS} mu[i]*x[i], sqrt(variance), solve_result,
+      if solve_result = "limit" then 1 else 0,
+      variance.relmipgap, _solve_elapsed_time,
+      card{i in ASSETS: x[i] > 1e-6} >> cardinality_results.csv;
+    printf {i in ASSETS: x[i] > 1e-6} "1,%d,%s,%.8f\n", k, i, x[i] >> cardinality_holdings.csv;
+    printf "Model %d, k = %d: %s, std dev = %.4f, gap = %.4f, time = %.2f s\n",
+      MODEL_NUM, k, solve_result, sqrt(variance), variance.relmipgap, _solve_elapsed_time;
+  } else {
+    printf "1,%d,%.6f,,,%s,0,,%.3f,0\n", k, R, solve_result, _solve_elapsed_time >> cardinality_results.csv;
+    printf "Model 1, k = %d: %s (no solution to report)\n", k, solve_result;
+  }
+}
+
+#=================== MODEL 2 (equal weights 1/k) ===================
+reset;
+model model2.mod;
+data insample.dat;
+param R_mv; param sd_mv;
+data minvar.dat;
+suffix relmipgap OUT; #Lets Gurobi send back the optimality gap (must be declared before the loop)
+
+option solver gurobi;
+option gurobi_options 'mipgap=0.01 timelim=60 return_mipgap=3';
+option log_file 'correct_stock_hold_model2_log.txt'; #Save everything shown in the console to this file
+
+set K_VALUES := {3, 5, 10, 20};
+param MODEL_NUM := 2;
+param R_TARGET := (1/card(ASSETS)) * sum{i in ASSETS} mu[i]; #Keep the SAME target as model 1
+
+let R := R_TARGET;
+
+for {kk in K_VALUES} {
+  let k := kk;
+  solve;
+  if solve_result = "solved" or solve_result = "limit" then {
+    printf "2,%d,%.6f,%.6f,%.6f,%s,%d,%.6f,%.3f,%d\n",
+      k, R, (1/k) * sum{i in ASSETS} mu[i]*y[i], sqrt(variance), solve_result,
+      if solve_result = "limit" then 1 else 0,
+      variance.relmipgap, _solve_elapsed_time,
+      card{i in ASSETS: y[i] > 0.5} >> cardinality_results.csv;
+    printf {i in ASSETS: y[i] > 0.5} "2,%d,%s,%.8f\n", k, i, 1/k >> cardinality_holdings.csv;
+    printf "Model %d, k = %d: %s, std dev = %.4f, gap = %.4f, time = %.2f s\n",
+      MODEL_NUM, k, solve_result, sqrt(variance), variance.relmipgap, _solve_elapsed_time;
+  } else {
+    printf "2,%d,%.6f,,,%s,0,,%.3f,0\n", k, R, solve_result, _solve_elapsed_time >> cardinality_results.csv;
+    printf "Model 2, k = %d: %s (no solution to report)\n", k, solve_result;
+  }
+}
+
+close cardinality_results.csv;
+close cardinality_holdings.csv;
+printf "\nSaved cardinality_results.csv and cardinality_holdings.csv\n";
+option log_file ''; #Stop

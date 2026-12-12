@@ -1,0 +1,36 @@
+
+Target return R = 0.1971 (R_mv = 0.0763)
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 60
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01948087704
+2.53379e+06 simplex iterations
+341418 branching nodes
+absmipgap=0.0001595, relmipgap=0.00818753
+
+suffix absmipgap OUT;
+Model 1, k = 3: solved, std dev = 0.1396, gap = 0.0082, time = 42.18 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 60
+  mip:return_gap = 3
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01484021053
+4.25576e+06 simplex iterations
+479936 branching nodes
+absmipgap=0.00267166, relmipgap=0.180029
+Model 1, k = 5: limit, std dev = 0.1218, gap = 0.1800, time = 60.44 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 60
+  mip:return_gap = 3
+Gurobi 13.0.3: time limit, feasible solution; objective 0.01156875781
+5.44046e+06 simplex iterations
+581711 branching nodes
+absmipgap=0.00103966, relmipgap=0.0898683
+Model 1, k = 10: limit, std dev = 0.1076, gap = 0.0899, time = 60.45 s
+Gurobi 13.0.3:   mip:gap = 0.01
+  lim:time = 60
+  mip:return_gap = 3
+Gurobi 13.0.3: optimal solution; objective 0.01012388931
+694692 simplex iterations
+112027 branching nodes
+absmipgap=0.000100737, relmipgap=0.00995039
+Model 1, k = 20: solved, std dev = 0.1006, gap = 0.0100, time = 9.85 s

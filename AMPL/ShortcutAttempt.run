@@ -1,0 +1,59 @@
+#IEMS 313 Phase II - Task 6: shortcut attempt - does giving model 1 a place to start help on its hardest instances?
+#For every model 1 solve that timed out in the default backtest, solve it twice with the same settings:
+#  cold = Gurobi starts from nothing (mip:start=0)
+#  warm = Gurobi starts from model 2's equal-weight portfolio (always feasible for model 1)
+#Needs: Shortcut_Attempt.py run first. Writes ShortcutAttempt_results.csv
+#Run in the AMPL IDE:  include ShortcutAttempt.run;
+
+reset;
+model model1.mod;
+suffix relmipgap OUT;
+
+param CONFIG symbolic := 'default'; #The shortcut attempt always uses the default backtest
+set DATES ordered;
+data ("backtest_dats/" & CONFIG & "/dates.dat");
+param R_mv_all{DATES}; param sd_mv_all{DATES};
+data ("backtest_dats/" & CONFIG & "/minvar_all.dat");
+
+set CASES dimen 3; #(date, k, c) for every model 1 solve that timed out
+data ("ShortcutAttempt/cases.dat");
+param ystart{ASSETS} default 0; #1 for the stocks model 2 picked
+
+param start_sd; #Std dev of the starting portfolio (model 2's answer)
+option solver gurobi;
+option log_file 'ShortcutAttempt_log.txt';
+
+printf "date,k,c,method,status,timed_out,std_dev,gap,solve_time,start_std_dev\n" > ShortcutAttempt_results.csv;
+
+for {(d, kk, cc) in CASES} {
+  reset data ASSETS, mu, Sigma, ystart;
+  data ("backtest_dats/" & CONFIG & "/" & d & ".dat");
+  data ("ShortcutAttempt/ws_" & d & "_k" & kk & "_c" & cc & ".dat");
+  let k := kk;
+  let R := R_mv_all[d] + cc * sd_mv_all[d];
+  let start_sd := sqrt(sum{i in ASSETS, j in ASSETS} Sigma[i,j] * (ystart[i]/k) * (ystart[j]/k));
+
+  #----- COLD: no starting solution -----
+  option gurobi_options 'mip:gap=0.01 lim:time=30 mip:return_gap=3 mip:start=0';
+  solve;
+  printf "%s,%d,%g,cold,%s,%d,%.6f,%.6f,%.3f,%.6f\n", d, k, cc, solve_result,
+    if solve_result = "limit" then 1 else 0, sqrt(variance), variance.relmipgap, _solve_elapsed_time, start_sd
+    >> ShortcutAttempt_results.csv;
+  printf "%s, k = %d, c = %g, COLD: %s, std dev = %.4f, gap = %.4f, %.1f s\n",
+    d, k, cc, solve_result, sqrt(variance), variance.relmipgap, _solve_elapsed_time;
+
+  #----- WARM: start from model 2's portfolio (equal weights on its k stocks) -----
+  let {i in ASSETS} y[i] := ystart[i];
+  let {i in ASSETS} x[i] := ystart[i] / k;
+  option gurobi_options 'mip:gap=0.01 lim:time=30 mip:return_gap=3 mip:start=1';
+  solve;
+  printf "%s,%d,%g,warm,%s,%d,%.6f,%.6f,%.3f,%.6f\n", d, k, cc, solve_result,
+    if solve_result = "limit" then 1 else 0, sqrt(variance), variance.relmipgap, _solve_elapsed_time, start_sd
+    >> ShortcutAttempt_results.csv;
+  printf "%s, k = %d, c = %g, WARM: %s, std dev = %.4f, gap = %.4f, %.1f s (start std dev %.4f)\n",
+    d, k, cc, solve_result, sqrt(variance), variance.relmipgap, _solve_elapsed_time, start_sd;
+}
+
+close ShortcutAttempt_results.csv;
+printf "\nSaved ShortcutAttempt_results.csv\n";
+option log_file '';

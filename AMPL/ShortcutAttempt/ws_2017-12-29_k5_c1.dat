@@ -1,0 +1,7 @@
+param ystart :=
+  'DIS' 1
+  'AXP' 1
+  'LMT' 1
+  'EVRG' 1
+  'SO' 1
+;

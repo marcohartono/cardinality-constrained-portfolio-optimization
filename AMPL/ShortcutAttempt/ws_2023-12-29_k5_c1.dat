@@ -1,0 +1,7 @@
+param ystart :=
+  'EA' 1
+  'SJM' 1
+  'WMT' 1
+  'MRK' 1
+  'DGX' 1
+;

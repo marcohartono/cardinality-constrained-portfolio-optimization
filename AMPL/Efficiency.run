@@ -1,0 +1,89 @@
+#IEMS 313 Phase II - Task 2: efficient frontiers for both models and each k
+#For each k, solve for N_POINTS target returns evenly spaced from R_mv up to the highest
+#return the model can reach, and record the minimum std dev at each target.
+#Needs minvar.dat (run minimize_var.run first).
+#Writes frontier_results.csv (one row per solve) and frontier_holdings.csv (stocks held).
+#Run in the AMPL IDE:  include efficiency.run;
+#Total solves = 2 models x 4 k x N_POINTS. Lower N_POINTS or timelim if it takes too long.
+
+#=================== MODEL 1 (optimized weights) ===================
+reset;
+model model1.mod;
+data insample.dat;
+param R_mv; param sd_mv;
+data minvar.dat;
+suffix relmipgap OUT; #Lets Gurobi send back the optimality gap (must be declared before the loop)
+
+option solver gurobi;
+option gurobi_options 'mipgap=0.01 timelim=60 return_mipgap=3';
+option log_file 'efficiency_model1_log.txt'; #Save everything shown in the console to this file
+
+set K_VALUES := {3, 5, 10, 20}; #Values of k to test
+param N_POINTS := 12; #Number of target returns per frontier
+param R_max := max{i in ASSETS} mu[i]; #Highest reachable: all money in the best stock
+
+printf "model,k,point,R_target,R_achieved,std_dev,status,timed_out,gap,solve_time,n_held\n" > frontier_results.csv;
+printf "model,k,point,ticker,weight\n" > frontier_holdings.csv;
+
+for {kk in K_VALUES} {
+  let k := kk;
+  for {p in 0..N_POINTS-1} {
+    let R := R_mv + p * (R_max - R_mv) / (N_POINTS - 1);
+    solve;
+    if solve_result = "solved" or solve_result = "limit" then {
+      printf "1,%d,%d,%.6f,%.6f,%.6f,%s,%d,%.6f,%.3f,%d\n",
+        k, p, R, sum{i in ASSETS} mu[i]*x[i], sqrt(variance), solve_result,
+        if solve_result = "limit" then 1 else 0,
+        variance.relmipgap, _solve_elapsed_time,
+        card{i in ASSETS: x[i] > 1e-6} >> frontier_results.csv;
+      printf {i in ASSETS: x[i] > 1e-6} "1,%d,%d,%s,%.8f\n", k, p, i, x[i] >> frontier_holdings.csv;
+    } else {
+      printf "1,%d,%d,%.6f,,,%s,0,,%.3f,0\n", k, p, R, solve_result, _solve_elapsed_time >> frontier_results.csv;
+    }
+    printf "Model 1, k = %d, point %d (R = %.4f): %s, %.2f s\n", k, p, R, solve_result, _solve_elapsed_time;
+  }
+}
+
+#=================== MODEL 2 (equal weights 1/k) ===================
+reset;
+model model2.mod;
+data insample.dat;
+param R_mv; param sd_mv;
+data minvar.dat;
+suffix relmipgap OUT; #Lets Gurobi send back the optimality gap (must be declared before the loop)
+
+option solver gurobi;
+option gurobi_options 'mipgap=0.01 timelim=60 return_mipgap=3';
+option log_file 'efficiency_model2_log.txt'; #Save everything shown in the console to this file
+
+set K_VALUES := {3, 5, 10, 20};
+param N_POINTS := 12;
+
+#Highest reachable return for model 2 = average of the k highest-mu stocks (depends on k)
+param rank{i in ASSETS} := 1 + card{j in ASSETS: mu[j] > mu[i]}; #1 = highest mu
+param R_max;
+
+for {kk in K_VALUES} {
+  let k := kk;
+  let R_max := (1/k) * sum{i in ASSETS: rank[i] <= k} mu[i];
+  for {p in 0..N_POINTS-1} {
+    let R := R_mv + p * (R_max - R_mv) / (N_POINTS - 1);
+    solve;
+    if solve_result = "solved" or solve_result = "limit" then {
+      printf "2,%d,%d,%.6f,%.6f,%.6f,%s,%d,%.6f,%.3f,%d\n",
+        k, p, R, (1/k) * sum{i in ASSETS} mu[i]*y[i], sqrt(variance), solve_result,
+        if solve_result = "limit" then 1 else 0,
+        variance.relmipgap, _solve_elapsed_time,
+        card{i in ASSETS: y[i] > 0.5} >> frontier_results.csv;
+      printf {i in ASSETS: y[i] > 0.5} "2,%d,%d,%s,%.8f\n", k, p, i, 1/k >> frontier_holdings.csv;
+    } else {
+      printf "2,%d,%d,%.6f,,,%s,0,,%.3f,0\n", k, p, R, solve_result, _solve_elapsed_time >> frontier_results.csv;
+    }
+    printf "Model 2, k = %d, point %d (R = %.4f): %s, %.2f s\n", k, p, R, solve_result, _solve_elapsed_time;
+  }
+}
+
+close frontier_results.csv;
+close frontier_holdings.csv;
+printf "\nSaved frontier_results.csv and frontier_holdings.csv\n";
+option log_file ''; #Stop logging

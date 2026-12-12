@@ -1,0 +1,22 @@
+param ystart :=
+  'VZ' 1
+  'CPB' 1
+  'KO' 1
+  'GIS' 1
+  'KR' 1
+  'PG' 1
+  'TSN' 1
+  'WMT' 1
+  'OXY' 1
+  'CME' 1
+  'BDX' 1
+  'COR' 1
+  'JNJ' 1
+  'MRK' 1
+  'ZBH' 1
+  'EXPD' 1
+  'LMT' 1
+  'NOC' 1
+  'ACN' 1
+  'SNPS' 1
+;
